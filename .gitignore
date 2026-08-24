@@ -17,3 +17,8 @@ local.properties
 .env
 node_modules
 debug.keystore
+*.jks
+*.keystore
+google-services.json
+.env.*
+!.env.example
