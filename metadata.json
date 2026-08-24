@@ -1,0 +1,6 @@
+{
+  "name": "حضور وإجازات مطر",
+  "description": "تطبيق الحضور والانصراف وطلبات الإجازات الميداني لموظفي شركة مطر للمصاعد والسلالم المتحركة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
